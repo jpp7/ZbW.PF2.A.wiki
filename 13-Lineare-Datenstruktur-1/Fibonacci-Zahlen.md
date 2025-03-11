@@ -59,6 +59,7 @@ Die **Fibonacci-Folge** ist eine faszinierende mathematische Zahlenreihe, die au
 
 ✨ **Fibonacci ist überall!** ✨ 😊
 
+---
 
 ## Code Beispiele:
 
