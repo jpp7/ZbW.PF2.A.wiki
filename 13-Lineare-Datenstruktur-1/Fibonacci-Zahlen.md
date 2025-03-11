@@ -120,7 +120,7 @@ class Program
 ```
 *CodeSample: Fibonacci-Zahlen iterativ*
 
-## Fazit
+### Fazit
 
 - Rekursion: Exponentielle Laufzeit (sehr langsam für Grösse n)
 - Iterative Methode: Lineare Laufzeit O(n), sehr effizient
