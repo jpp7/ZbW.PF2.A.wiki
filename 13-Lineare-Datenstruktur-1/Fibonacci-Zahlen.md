@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 # Was ist die Fibonacci-Folge?
 
 Die **Fibonacci-Folge** ist eine mathematische Zahlenreihe, die nach dem italienischen Mathematiker **Leonardo Fibonacci** benannt wurde. Sie beginnt mit den Zahlen **0** und **1**, und jede weitere Zahl ist die **Summe der beiden vorhergehenden Zahlen**.
