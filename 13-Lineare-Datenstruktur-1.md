@@ -6,7 +6,7 @@ In dieser Vorlesung beschäftigen wir uns mit **linearen Datenstrukturen**, insb
 
 #### Lernziele
 
-- Verständnis für **lineare Datenstrukturen** und ihre Unterschiede zu nicht-linearen Strukturen.
+- Verständnis für **lineare Datenstrukturen** und ihre Unterschiede zu nicht-linearen Datenstrukturen**.
 - Unterscheidung zwischen **Arrays** und **dynamischen Listen**.
 - Implementierung einer **einfach verketteten Liste (Singly Linked List)** mit Methoden zum **Hinzufügen, Suchen und Entfernen** von Elementen.
 - Einführung in die **doppelt verkettete Liste (Doubly Linked List)** und deren Vor- und Nachteile.
