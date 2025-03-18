@@ -1,12 +1,10 @@
-# 13 Lineare Datenstruktur 1
+## Einführung in Lineare Datenstrukturen
 
-# Einführung in Lineare Datenstrukturen
-
-## Themenübersicht
+### Themenübersicht
 
 In dieser Vorlesung beschäftigen wir uns mit **linearen Datenstrukturen**, insbesondere mit **Arrays, Listen und Stacks**.
 
-### Lernziele
+#### Lernziele
 
 - Verständnis für **lineare Datenstrukturen** und ihre Unterschiede zu nicht-linearen Strukturen.
 - Unterscheidung zwischen **Arrays** und **dynamischen Listen**.
@@ -15,7 +13,7 @@ In dieser Vorlesung beschäftigen wir uns mit **linearen Datenstrukturen**, insb
 - Funktionsweise eines **Stacks** (Last-In-First-Out, LIFO) verstehen und Implementierung mittels **Array und Linked List**.
 - **Vergleichsanalyse** der Datenstrukturen hinsichtlich **Leistung und Speicherverwaltung**.
 
-### Praxis & Übungen
+#### Praxis & Übungen
 
 - Implementierung einer **Singly Linked List** mit Methoden wie `Add`, `Contains`, `Remove` und `FindByIndex`.
 - Erweiterung der **Linked List** um einen **Indexer** zur Nutzung wie ein Array.
