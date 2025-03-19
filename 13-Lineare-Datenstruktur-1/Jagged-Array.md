@@ -1,7 +1,7 @@
 # Jagged Arrays in C#
 
 ## Was ist ein Jagged Array?
-Ein **Jagged Array** (gezacktes Array) ist ein **Array von Arrays**, wobei die inneren Arrays unterschiedliche Längen haben können. Dies unterscheidet es von einem **mehrdimensionalen Array**, bei dem jede Dimension eine feste Größe hat.
+Ein **Jagged Array** (gezacktes Array) ist ein **Array von Arrays**, wobei die inneren Arrays unterschiedliche Längen haben können. Dies unterscheidet es von einem **mehrdimensionalen Array**, bei dem jede Dimension eine feste Grösse hat.
 
 ---
 
@@ -75,12 +75,12 @@ Zeile 2: 20 21 22 23
 
 ## **Vorteile von Jagged Arrays**
 ✅ **Speichereffizient**, wenn die Zeilen unterschiedliche Längen haben.  
-✅ **Mehr Flexibilität**, da jede Zeile eine eigene Größe hat.  
-✅ **Schnellerer Zugriff**, wenn Zeilen unterschiedlich groß sind (kein unnötiger Speicherverbrauch).  
+✅ **Mehr Flexibilität**, da jede Zeile eine eigene Grösse hat.  
+✅ **Schnellerer Zugriff**, wenn Zeilen unterschiedlich gross sind (kein unnötiger Speicherverbrauch).  
 
 🚫 **Nachteil:** Erfordert **zusätzliche Dereferenzierung**, da jede Zeile ein eigener Array-Referenztyp ist.
 
 ---
 
 ## **Fazit**
-Ein **Jagged Array** ist eine flexible Möglichkeit, Arrays mit unterschiedlicher Größe zu speichern. Es eignet sich besonders gut für **nicht-rechteckige Datenstrukturen**, wie etwa **Dreiecksmatrizen oder ungleich verteilte Daten**.
+Ein **Jagged Array** ist eine flexible Möglichkeit, Arrays mit unterschiedlicher Grösse zu speichern. Es eignet sich besonders gut für **nicht-rechteckige Datenstrukturen**, wie etwa **Dreiecksmatrizen oder ungleich verteilte Daten**.
